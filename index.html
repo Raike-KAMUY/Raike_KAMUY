@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+    <html lang="ja">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="Official links for Raike_KAMUY.">
+        <meta name="theme-color" content="#e9dfca">
+        <title>Raike_KAMUY</title>
+        <style>
+        :root {
+            --bg: #e9dfca;
+            --fg: #2b2620;
+            --muted: #7a6f5d;
+            --border: #2b2620;
+            --hover-bg: #2b2620;
+            --hover-fg: #e9dfca;
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+            --bg: #1f1b16;
+            --fg: #e9dfca;
+            --muted: #9a8f7b;
+            --border: #e9dfca;
+            --hover-bg: #e9dfca;
+            --hover-fg: #1f1b16;
+            }
+        }
+        * { box-sizing: border-box; }
+        html, body { height: 100%; margin: 0; }
+        body {
+            background: var(--bg);
+            color: var(--fg);
+            font-family: "Helvetica Neue", Arial, "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 24px;
+        }
+        main { text-align: center; width: 100%; max-width: 420px; }
+        h1 {
+            font-size: clamp(2rem, 8vw, 3rem);
+            letter-spacing: 0.08em;
+            margin: 0 0 32px;
+            font-weight: 700;
+        }
+        .links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+        }
+        .links a {
+            min-width: 96px;
+            padding: 10px 22px;
+            border: 2px solid var(--border);
+            border-radius: 999px;
+            color: var(--fg);
+            text-decoration: none;
+            font-weight: 600;
+            letter-spacing: 0.05em;
+            transition: background 0.15s, color 0.15s;
+        }
+        .links a:hover, .links a:focus-visible {
+            background: var(--hover-bg);
+            color: var(--hover-fg);
+            outline: none;
+        }
+        .vrc { margin-top: 12px; display: flex; justify-content: center; }
+        footer { margin-top: 36px; font-size: 0.85rem; color: var(--muted); }
+        </style>
+    </head>
+    <body>
+        <main>
+            <h1>Raike_KAMUY</h1>
+            <nav class="links" aria-label="Links">
+            <a href="https://x.com/Raike_KAMUY" target="_blank" rel="noopener noreferrer">X</a>
+            <a href="https://x.com/home" target="_blank" rel="noopener noreferrer">X²</a>
+            </nav>
+            <div class="vrc">
+            <nav class="links" aria-label="VRChat">
+                <a href="https://vrchat.com/home/user/usr_f82407fc-2650-4640-b302-27998b06b360" target="_blank" rel="noopener noreferrer">VRC</a>
+            </nav>
+            </div>
+            <footer>Official links</footer>
+        </main>
+    </body>
+</html>
