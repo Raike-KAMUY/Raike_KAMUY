@@ -1,1 +1,0 @@
-# Raike_KAMUY
